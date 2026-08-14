@@ -1,0 +1,61 @@
+.a{
+    margin-bottom:20px;
+    align-items:center;
+    text-align:center;
+
+}
+.bb{
+    
+    width:100vw;
+    background-size:cover;
+    background-repeat:repeat;
+    background-image: url(https://img.magnific.com/free-photo/top-view-movie-lettering-yellow-background-with-copy-space_23-2148425108.jpg?semt=ais_test_b&w=740&q=80);
+}
+.movies{
+    display:flex;
+    gap: 13px;
+    justify-content:center;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    
+
+    
+}
+.a1{
+    height:500px;
+    width:250px;
+     border-color:rgb(17, 17, 17);
+    text-align:center;
+    border-radius:4px;
+    margin-top:30px;
+    color:rgb(7, 7, 7);
+    /* border: 2px solid rgb(17, 17, 17); */
+    /* background-color:rgb(243, 238, 197); */
+    
+}
+.button{
+    background-color: rgb(68, 68, 228);
+    color:aliceblue;
+    width:90px;
+    height:20px;
+}
+.img{
+    margin-top:10px;
+    /* height:220px; */
+    /* width:200px; */
+    
+}
+.b{
+    position:sticky;
+    top:2px;
+}
+.d{
+    height:20px;
+    width:200px;
+}
+
+
+
+    
+
+
